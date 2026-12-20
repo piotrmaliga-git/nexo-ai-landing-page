@@ -56,7 +56,7 @@ src/
 ├── assets/             Images used by the page (logo for navbar, footer, hero, and favicon)
 ├── components/
 │   ├── layout/         Header, Footer, LanguageSwitcher, BackToTop
-│   └── sections/       Hero, Features, Toolkit, Closing
+│   └── sections/       Hero, Features, Faq, Toolkit, Closing
 ├── shared/ui/          Small reusable UI used across the page (Brand, Arrow, StartButton)
 ├── hooks/              usePreferences — language and theme state
 ├── styles/             Global styles and shared styled primitives (container, buttons, headings)

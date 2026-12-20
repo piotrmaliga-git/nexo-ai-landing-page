@@ -11,33 +11,6 @@ export const FeaturesSection = styled.section`
   }
 `;
 
-export const SectionHeading = styled.div`
-  display: flex;
-  align-items: end;
-  justify-content: space-between;
-  gap: 40px;
-  margin-bottom: 48px;
-  .muted-heading {
-    color: #8c94bc;
-  }
-  & > p {
-    max-width: 420px;
-    margin-bottom: 4px;
-    color: var(--muted);
-    font-size: 16px;
-    line-height: 1.75;
-  }
-  [data-theme='light'] & .muted-heading {
-    color: #626f98;
-  }
-  @media (max-width: 600px) {
-    display: block;
-    & > p {
-      margin-top: 25px;
-    }
-  }
-`;
-
 export const FeatureGrid = styled.div`
   display: grid;
   grid-template-columns: repeat(3, 1fr);

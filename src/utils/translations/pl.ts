@@ -5,6 +5,7 @@ export const pl = {
   skip: 'Przejdź do treści',
   backToTop: 'Wróć na górę',
   how: 'Jak to działa',
+  faq: 'FAQ',
   toolkit: 'Zestaw narzędzi',
   language: 'Język',
   light: 'Włącz jasny motyw',
@@ -37,6 +38,35 @@ export const pl = {
       link: 'Poznaj umiejętności',
     },
   },
+  faqTitle: 'Najczęstsze pytania.',
+  faqDescription: 'Krótko o tym, czym jest Nexo AI, co zawiera i jak zacząć.',
+  faqItems: [
+    {
+      question: 'Czym jest Nexo AI?',
+      answer:
+        'To zbiór agentów, umiejętności i ewaluatorów opartych na scenariuszach dla GitHub Copilot, wspierających tworzenie oprogramowania z pomocą AI. To zestaw instrukcji, a nie aplikacja.',
+    },
+    {
+      question: 'Jak go zainstalować?',
+      answer:
+        'Uruchom instalator z przewodnika po wtyczce. Działa w systemach Windows, Linux i macOS. Instrukcję otworzysz przyciskiem Zacznij teraz na tej stronie.',
+    },
+    {
+      question: 'Co zawiera?',
+      answer:
+        'Dwóch agentów: Orchestrator planuje i deleguje pracę, a Executor ją realizuje. Umiejętności obejmują Git, opisy pull requestów, testy i zrzuty ekranu w Playwright oraz styl odpowiedzi.',
+    },
+    {
+      question: 'Czy agenci potrzebują czegoś z mojego projektu?',
+      answer:
+        'Szukają dokumentów projektu, takich jak plan wdrożenia i wymagania techniczne. Jeśli ich brakuje, informują o tym i pracują na podstawie Twojego zadania oraz konwencji repozytorium.',
+    },
+    {
+      question: 'Co sprawdzają ewaluatory?',
+      answer:
+        'Analizują wyniki scenariusza i oznaczają elementy do przeglądu przez człowieka. Nie uruchamiają Copilota, więc nie potwierdzą, że agent został wczytany ani że polecenie zostało wykonane.',
+    },
+  ],
   builtWay: 'Stworzone dla Twojego',
   alreadyWork: 'sposobu pracy.',
   toolkitDescription:
