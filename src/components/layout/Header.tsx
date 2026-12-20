@@ -2,8 +2,8 @@ import { Moon, Sun } from 'lucide-react';
 
 import { Arrow } from '../../shared/ui/Arrow';
 import { Brand } from '../../shared/ui/Brand';
-import { REPOSITORY_URL } from '../../utils/constants';
-import type { HeaderProps } from '../../utils/interfaces';
+import { REPOSITORY_URL } from '../../shared/utils/constants';
+import type { HeaderProps } from '../../shared/utils/interfaces';
 import { HeaderActions, HeaderLayout, Navigation, ThemeToggle } from './Header.styles';
 import { LanguageSwitcher } from './LanguageSwitcher';
 

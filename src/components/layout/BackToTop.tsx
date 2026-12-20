@@ -1,8 +1,8 @@
 import { ArrowUp } from 'lucide-react';
 import { useEffect, useState } from 'react';
 
-import { BACK_TO_TOP_SCROLL_THRESHOLD } from '../../utils/constants';
-import type { LabelProps } from '../../utils/interfaces';
+import { BACK_TO_TOP_SCROLL_THRESHOLD } from '../../shared/utils/constants';
+import type { LabelProps } from '../../shared/utils/interfaces';
 import { BackToTopButton } from './BackToTop.styles';
 
 function scrollToTop() {

@@ -1,6 +1,6 @@
 import { GB, PL } from 'country-flag-icons/react/3x2';
 
-import logoUrl from '../../assets/nexo-ai-logo.svg';
+import logoUrl from '../../../assets/nexo-ai-logo.svg';
 import type { Language, Theme } from '../types';
 
 export const LOGO_URL = logoUrl;

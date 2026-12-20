@@ -1,7 +1,7 @@
 import { Arrow } from '../../shared/ui/Arrow';
+import { REPOSITORY_URL } from '../../shared/utils/constants';
+import type { ContentProps } from '../../shared/utils/interfaces';
 import { GradientText, SectionTitle, TextLink } from '../../styles/shared';
-import { REPOSITORY_URL } from '../../utils/constants';
-import type { ContentProps } from '../../utils/interfaces';
 import { ToolkitDescription, ToolkitList, ToolkitSection } from './Toolkit.styles';
 
 export function Toolkit({ content: t }: ContentProps) {

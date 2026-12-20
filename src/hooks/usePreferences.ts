@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 
-import { DEFAULT_LANGUAGE, DEFAULT_THEME, STORAGE_KEYS, THEME_COLORS } from '../utils/constants';
-import type { Preferences } from '../utils/interfaces';
-import type { Language, Theme } from '../utils/types';
+import { DEFAULT_LANGUAGE, DEFAULT_THEME, STORAGE_KEYS, THEME_COLORS } from '../shared/utils/constants';
+import type { Preferences } from '../shared/utils/interfaces';
+import type { Language, Theme } from '../shared/utils/types';
 
 export function isLanguage(value: string | null | undefined): value is Language {
   return value === 'en' || value === 'pl';

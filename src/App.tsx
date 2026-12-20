@@ -9,8 +9,8 @@ import { Features } from './components/sections/Features';
 import { Hero } from './components/sections/Hero';
 import { Toolkit } from './components/sections/Toolkit';
 import { usePreferences } from './hooks/usePreferences';
+import { translations } from './shared/utils/translations';
 import { GlobalStyle, PageShell, SkipLink } from './styles/global';
-import { translations } from './utils/translations';
 
 export default function App() {
   const { language, theme, changeLanguage, changeTheme } = usePreferences();
