@@ -89,5 +89,5 @@ export const en = {
   visualPlan: 'Plan',
   visualBuild: 'Build',
   visualReview: 'Review',
-  pageTitle: 'Nexo AI — Find your flow',
+  pageTitle: 'Nexo AI - Find your flow',
 } as const satisfies Translation;

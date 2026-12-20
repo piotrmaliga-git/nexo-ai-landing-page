@@ -2,7 +2,7 @@
 
 ![Nexo AI](assets/nexo-ai-banner.svg)
 
-The marketing page for [Nexo AI](https://github.com/piotrmaliga-git/nexo-ai) — reusable agents and skills for GitHub Copilot.
+The marketing page for [Nexo AI](https://github.com/piotrmaliga-git/nexo-ai) - reusable agents and skills for GitHub Copilot.
 
 **Live site:** https://nexo-ai-landing-page.vercel.app
 
@@ -65,7 +65,7 @@ src/
 │       ├── interfaces/ Translation shape and component props
 │       ├── translations/ en.ts, pl.ts
 │       └── types/      Language and Theme
-├── hooks/              usePreferences — language and theme state
+├── hooks/              usePreferences - language and theme state
 ├── styles/             Global styles and shared styled primitives (container, buttons, headings)
 ├── App.tsx             Page layout
 ├── main.tsx            Browser entry (hydrates the pre-rendered HTML)
@@ -81,7 +81,7 @@ Conventions:
 
 ## Adding or changing text
 
-All copy lives in `src/shared/utils/translations`. Add a key to the `Translation` interface in `src/shared/utils/interfaces`, then add the text to both `en.ts` and `pl.ts` — TypeScript fails the build if a language is missing a key.
+All copy lives in `src/shared/utils/translations`. Add a key to the `Translation` interface in `src/shared/utils/interfaces`, then add the text to both `en.ts` and `pl.ts` - TypeScript fails the build if a language is missing a key.
 
 ## How rendering works
 
