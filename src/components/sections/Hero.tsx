@@ -1,10 +1,10 @@
 import { Asterisk, Check, Code2, GitBranch } from 'lucide-react';
 
 import { StartButton } from '../../shared/ui/StartButton';
-import { GradientText, SecondaryButton } from '../../styles/shared';
+import { GradientText } from '../../styles/shared';
 import { LOGO_URL, REPOSITORY_URL } from '../../utils/constants';
 import type { ContentProps } from '../../utils/interfaces';
-import { HeroCopy, HeroSection, HeroVisual } from './Hero.styles';
+import { HeroCopy, HeroSection, HeroVisual, SecondaryButton } from './Hero.styles';
 
 export function Hero({ content: t }: ContentProps) {
   return (

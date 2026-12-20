@@ -52,9 +52,9 @@ Open the URL Vite prints (usually http://localhost:5173).
 public/                 Static files copied as-is (logo, banner)
 src/
 ├── components/
-│   ├── layout/         Header, Footer, LanguageSwitcher
+│   ├── layout/         Header, Footer, LanguageSwitcher, BackToTop
 │   └── sections/       Hero, Features, Toolkit, Closing
-├── shared/ui/          Small reusable UI used across the page (Brand, Arrow, StartButton, BackToTop)
+├── shared/ui/          Small reusable UI used across the page (Brand, Arrow, StartButton)
 ├── hooks/              usePreferences — language and theme state
 ├── styles/             Global styles and shared styled primitives (container, buttons, headings)
 ├── utils/

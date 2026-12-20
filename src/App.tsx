@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 
+import { BackToTop } from './components/layout/BackToTop';
 import { Footer } from './components/layout/Footer';
 import { Header } from './components/layout/Header';
 import { Closing } from './components/sections/Closing';
@@ -7,7 +8,6 @@ import { Features } from './components/sections/Features';
 import { Hero } from './components/sections/Hero';
 import { Toolkit } from './components/sections/Toolkit';
 import { usePreferences } from './hooks/usePreferences';
-import { BackToTop } from './shared/ui/BackToTop';
 import { GlobalStyle, PageShell, SkipLink } from './styles/global';
 import { translations } from './utils/translations';
 

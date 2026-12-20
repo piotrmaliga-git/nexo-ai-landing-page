@@ -1,6 +1,18 @@
 import { keyframes, styled } from 'styled-components';
 
-import { container } from '../../styles/shared';
+import { Button, container } from '../../styles/shared';
+
+export const SecondaryButton = styled(Button)`
+  border: 1px solid rgba(162, 171, 230, 0.25);
+  gap: 10px;
+  &:hover {
+    border-color: var(--violet);
+  }
+  svg {
+    width: 17px;
+    height: 17px;
+  }
+`;
 
 const signalPulse = keyframes`
   0%, 100% { opacity: .25; }
