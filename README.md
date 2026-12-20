@@ -1,6 +1,6 @@
 # Nexo AI landing page
 
-![Nexo AI](.github/assets/nexo-ai-banner.svg)
+![Nexo AI](assets/nexo-ai-banner.svg)
 
 The marketing page for [Nexo AI](https://github.com/piotrmaliga-git/nexo-ai) — reusable agents and skills for GitHub Copilot.
 
@@ -51,21 +51,22 @@ Open the URL Vite prints (usually http://localhost:5173).
 ## Project structure
 
 ```text
-.github/assets/         README-only images (banner); not shipped with the site
+assets/                 README-only images (banner); not shipped with the site
 public/                 Files served as-is at the site root (robots.txt, sitemap.xml)
 src/
 ├── assets/             Images used by the page (logo for navbar, footer, hero, and favicon)
 ├── components/
 │   ├── layout/         Header, Footer, LanguageSwitcher, BackToTop
 │   └── sections/       Hero, Features, Toolkit, Faq, Closing
-├── shared/ui/          Small reusable UI used across the page (Brand, Arrow, StartButton)
+├── shared/
+│   ├── ui/             Small reusable UI used across the page (Brand, Arrow, StartButton)
+│   └── utils/
+│       ├── constants/  URLs, storage keys, theme colors, language list
+│       ├── interfaces/ Translation shape and component props
+│       ├── translations/ en.ts, pl.ts
+│       └── types/      Language and Theme
 ├── hooks/              usePreferences — language and theme state
 ├── styles/             Global styles and shared styled primitives (container, buttons, headings)
-├── utils/
-│   ├── constants/      URLs, storage keys, theme colors, language list
-│   ├── interfaces/     Translation shape and component props
-│   ├── translations/   en.ts, pl.ts
-│   └── types/          Language and Theme
 ├── App.tsx             Page layout
 ├── main.tsx            Browser entry (hydrates the pre-rendered HTML)
 └── entry-server.tsx    Server entry used by prerender.js
@@ -80,7 +81,7 @@ Conventions:
 
 ## Adding or changing text
 
-All copy lives in `src/utils/translations`. Add a key to the `Translation` interface in `src/utils/interfaces`, then add the text to both `en.ts` and `pl.ts` — TypeScript fails the build if a language is missing a key.
+All copy lives in `src/shared/utils/translations`. Add a key to the `Translation` interface in `src/shared/utils/interfaces`, then add the text to both `en.ts` and `pl.ts` — TypeScript fails the build if a language is missing a key.
 
 ## How rendering works
 
@@ -92,5 +93,6 @@ Install the [Oxc extension](https://oxc.rs/docs/guide/usage/linter/editors.html)
 
 ## Continuous integration and deployment
 
-- **CI** (`.github/workflows/ci.yml`) runs lint, format check, tests, and build on every pull request and push to `main`.
-- **Deploy** is handled by [Vercel](https://vercel.com) through its GitHub integration: every push to `main` is deployed to production, and every pull request gets a preview URL. Vercel runs `npm run build` and serves `dist/`.
+- **CI** (`.github/workflows/ci.yml`) runs lint, format check, tests, and build on every pull request, push to `main`, and manual run.
+- **Production deploy** runs after CI succeeds on `main`, using Vercel CLI to build and deploy. Add GitHub Actions secrets `VERCEL_TOKEN`, `VERCEL_ORG_ID`, and `VERCEL_PROJECT_ID` before merging the workflow. Create a project-scoped token in Vercel and obtain the IDs from the locally linked `.vercel/project.json`; never commit credentials.
+- **Preview deploys** continue to use Vercel's GitHub integration. That integration also deploys `main`, so it will duplicate production deployments until automatic Git deployments for `main` are disabled in Vercel. Disable them only after the Actions deployment has been verified; see [Vercel's external pipeline guide](https://vercel.com/docs/git/external-pipelines).

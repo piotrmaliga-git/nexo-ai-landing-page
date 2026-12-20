@@ -1,9 +1,9 @@
 import { Code2, Command, Sparkles } from 'lucide-react';
 
 import { Arrow } from '../../shared/ui/Arrow';
+import { REPOSITORY_URL } from '../../shared/utils/constants';
+import type { ContentProps, Translation } from '../../shared/utils/interfaces';
 import { SectionHeading, SectionTitle, TextLink } from '../../styles/shared';
-import { REPOSITORY_URL } from '../../utils/constants';
-import type { ContentProps, Translation } from '../../utils/interfaces';
 import { FeatureCard, FeatureGrid, FeaturesSection } from './Features.styles';
 
 const cards = [

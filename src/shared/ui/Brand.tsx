@@ -1,4 +1,4 @@
-import { LOGO_URL } from '../../utils/constants';
+import { LOGO_URL } from '../utils/constants';
 import { BrandMark } from './Brand.styles';
 
 export function Brand() {
