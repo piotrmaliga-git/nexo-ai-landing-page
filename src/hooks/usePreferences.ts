@@ -46,7 +46,6 @@ export function usePreferences(): Preferences {
   const [language, setLanguage] = useState<Language>(DEFAULT_LANGUAGE);
   const [theme, setTheme] = useState<Theme>(DEFAULT_THEME);
 
-  // Preferences are applied after hydration so the pre-rendered markup always matches the first client render.
   /* oxlint-disable react/set-state-in-effect */
   useEffect(() => {
     setLanguage(readPreference(STORAGE_KEYS.language, detectLanguage(navigator.language), isLanguage));

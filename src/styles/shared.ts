@@ -70,15 +70,3 @@ export const PrimaryButton = styled(Button)`
     filter: brightness(1.1);
   }
 `;
-
-export const SecondaryButton = styled(Button)`
-  border: 1px solid rgba(162, 171, 230, 0.25);
-  gap: 10px;
-  &:hover {
-    border-color: var(--violet);
-  }
-  svg {
-    width: 17px;
-    height: 17px;
-  }
-`;
