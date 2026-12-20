@@ -1,5 +1,7 @@
 # Nexo AI landing page
 
+![Nexo AI](.github/assets/nexo-ai-banner.svg)
+
 The marketing page for [Nexo AI](https://github.com/piotrmaliga-git/nexo-ai) — reusable agents and skills for GitHub Copilot.
 
 **Live site:** https://piotrmaliga-git.github.io/nexo-ai-landing-page/
@@ -49,8 +51,9 @@ Open the URL Vite prints (usually http://localhost:5173).
 ## Project structure
 
 ```text
-public/                 Static files copied as-is (logo, banner)
+.github/assets/         README-only images (banner); not shipped with the site
 src/
+├── assets/             Images used by the page (logo for navbar, footer, hero, and favicon)
 ├── components/
 │   ├── layout/         Header, Footer, LanguageSwitcher, BackToTop
 │   └── sections/       Hero, Features, Toolkit, Closing
@@ -71,6 +74,7 @@ Conventions:
 
 - Each component keeps its styles in a sibling `*.styles.ts` file.
 - Styles shared by several components live in `src/styles`.
+- Images used by the page live in `src/assets` and are imported, so Vite fingerprints them and applies the base path.
 - Components used in more than one place live in `src/shared/ui`; components used once stay with their feature.
 
 ## Adding or changing text

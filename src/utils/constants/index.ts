@@ -1,8 +1,9 @@
 import { GB, PL } from 'country-flag-icons/react/3x2';
 
+import logoUrl from '../../assets/nexo-ai-logo.svg';
 import type { Language, Theme } from '../types';
 
-export const LOGO_URL = `${import.meta.env.BASE_URL}nexo-ai-logo.svg`;
+export const LOGO_URL = logoUrl;
 export const REPOSITORY_URL = 'https://github.com/piotrmaliga-git/nexo-ai';
 export const INSTALL_URL = `${REPOSITORY_URL}/blob/main/plugin/README.md#install-from-the-marketplace`;
 
