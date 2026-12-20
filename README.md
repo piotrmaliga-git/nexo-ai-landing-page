@@ -52,6 +52,7 @@ Open the URL Vite prints (usually http://localhost:5173).
 
 ```text
 .github/assets/         README-only images (banner); not shipped with the site
+public/                 Files served as-is at the site root (robots.txt, sitemap.xml)
 src/
 ├── assets/             Images used by the page (logo for navbar, footer, hero, and favicon)
 ├── components/
