@@ -42,7 +42,7 @@ export function LanguageSwitcher({ label, language, onChange }: LanguageSwitcher
         if (!event.currentTarget.contains(event.relatedTarget)) event.currentTarget.open = false;
       }}
     >
-      <LanguageSummary ref={summaryRef} aria-label={`${label}: ${selected.name}`}>
+      <LanguageSummary ref={summaryRef} aria-label={`${selected.code.toUpperCase()}, ${label}: ${selected.name}`}>
         <SelectedFlag className="flag" aria-hidden="true" focusable="false" />
         <span>{selected.code.toUpperCase()}</span>
         <ChevronDown className="chevron" size={15} aria-hidden="true" />

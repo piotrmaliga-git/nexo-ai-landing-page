@@ -4,7 +4,7 @@
 
 The marketing page for [Nexo AI](https://github.com/piotrmaliga-git/nexo-ai) — reusable agents and skills for GitHub Copilot.
 
-**Live site:** https://piotrmaliga-git.github.io/nexo-ai-landing-page/
+**Live site:** https://nexo-ai-landing-page.vercel.app
 
 ## Features
 
@@ -52,11 +52,12 @@ Open the URL Vite prints (usually http://localhost:5173).
 
 ```text
 .github/assets/         README-only images (banner); not shipped with the site
+public/                 Files served as-is at the site root (robots.txt, sitemap.xml)
 src/
 ├── assets/             Images used by the page (logo for navbar, footer, hero, and favicon)
 ├── components/
 │   ├── layout/         Header, Footer, LanguageSwitcher, BackToTop
-│   └── sections/       Hero, Features, Toolkit, Closing
+│   └── sections/       Hero, Features, Toolkit, Faq, Closing
 ├── shared/ui/          Small reusable UI used across the page (Brand, Arrow, StartButton)
 ├── hooks/              usePreferences — language and theme state
 ├── styles/             Global styles and shared styled primitives (container, buttons, headings)
@@ -92,4 +93,4 @@ Install the [Oxc extension](https://oxc.rs/docs/guide/usage/linter/editors.html)
 ## Continuous integration and deployment
 
 - **CI** (`.github/workflows/ci.yml`) runs lint, format check, tests, and build on every pull request and push to `main`.
-- **Deploy** (`.github/workflows/deploy.yml`) builds the site and publishes `dist/` to GitHub Pages on every push to `main`. It can also be started manually from the Actions tab.
+- **Deploy** is handled by [Vercel](https://vercel.com) through its GitHub integration: every push to `main` is deployed to production, and every pull request gets a preview URL. Vercel runs `npm run build` and serves `dist/`.

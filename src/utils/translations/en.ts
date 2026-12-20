@@ -5,6 +5,7 @@ export const en = {
   skip: 'Skip to content',
   backToTop: 'Back to top',
   how: 'How it works',
+  faq: 'FAQ',
   toolkit: 'The toolkit',
   language: 'Language',
   light: 'Switch to light mode',
@@ -37,6 +38,35 @@ export const en = {
       link: 'Explore the skills',
     },
   },
+  faqTitle: 'Got questions?',
+  faqSubtitle: 'Here are the answers.',
+  faqItems: [
+    {
+      question: 'What is Nexo AI?',
+      answer:
+        'A collection of reusable GitHub Copilot agents, skills, and scenario-based evaluators for AI-assisted software development. It is a toolkit of instructions, not an application.',
+    },
+    {
+      question: 'How do I install it?',
+      answer:
+        'Run the one-shot installer from the plugin guide. It works on Windows, Linux, and macOS. Use the Get started button on this page to open the instructions.',
+    },
+    {
+      question: 'What is included?',
+      answer:
+        'Two agents: the Orchestrator plans and delegates work, and the Executor implements it. Skills cover Git, pull request descriptions, Playwright tests and screenshots, and response style.',
+    },
+    {
+      question: 'Do the agents need anything from my project?',
+      answer:
+        'They look for project documents such as an implementation plan and technical requirements. If those are missing, they say so and continue from your request and your repository conventions.',
+    },
+    {
+      question: 'What do the evaluators check?',
+      answer:
+        'They inspect the results of a scenario and flag items for human review. They do not run Copilot, so they cannot prove that an agent was loaded or that a command ran.',
+    },
+  ],
   builtWay: 'Built for the way',
   alreadyWork: 'you already work.',
   toolkitDescription:

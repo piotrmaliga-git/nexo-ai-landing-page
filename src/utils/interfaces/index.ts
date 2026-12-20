@@ -6,11 +6,17 @@ export interface FeatureContent {
   link: string;
 }
 
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
 export interface Translation {
   navigation: string;
   skip: string;
   backToTop: string;
   how: string;
+  faq: string;
   toolkit: string;
   language: string;
   light: string;
@@ -29,6 +35,9 @@ export interface Translation {
     readonly executor: FeatureContent;
     readonly skills: FeatureContent;
   };
+  faqTitle: string;
+  faqSubtitle: string;
+  faqItems: readonly FaqItem[];
   builtWay: string;
   alreadyWork: string;
   toolkitDescription: string;
