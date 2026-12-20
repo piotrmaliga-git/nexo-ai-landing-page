@@ -14,8 +14,8 @@ export function Header({ content: t, language, theme, onLanguageChange, onThemeC
       <Brand />
       <Navigation aria-label={t.navigation}>
         <a href="#how-it-works">{t.how}</a>
-        <a href="#faq">{t.faq}</a>
         <a href="#toolkit">{t.toolkit}</a>
+        <a href="#faq">{t.faq}</a>
         <a href={REPOSITORY_URL}>
           GitHub <Arrow />
         </a>

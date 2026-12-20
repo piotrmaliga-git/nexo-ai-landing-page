@@ -39,8 +39,8 @@ export default function App() {
         <main id="main-content" tabIndex={-1}>
           <Hero content={content} />
           <Features content={content} />
-          <Faq content={content} />
           <Toolkit content={content} />
+          <Faq content={content} />
           <Closing content={content} />
         </main>
         <Footer content={content} />
