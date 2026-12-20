@@ -8,8 +8,11 @@ export function Faq({ content: t }: ContentProps) {
   return (
     <FaqSection id="faq" aria-labelledby="faq-title">
       <SectionHeading>
-        <SectionTitle id="faq-title">{t.faqTitle}</SectionTitle>
-        <p>{t.faqDescription}</p>
+        <SectionTitle id="faq-title">
+          {t.faqTitle}
+          <br />
+          <span className="muted-heading">{t.faqSubtitle}</span>
+        </SectionTitle>
       </SectionHeading>
       <FaqList>
         {t.faqItems.map(({ question, answer }) => (

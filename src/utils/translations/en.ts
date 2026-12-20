@@ -38,8 +38,8 @@ export const en = {
       link: 'Explore the skills',
     },
   },
-  faqTitle: 'Questions, answered.',
-  faqDescription: 'The short version of what Nexo AI is, what it includes, and how to start.',
+  faqTitle: 'Got questions?',
+  faqSubtitle: 'Here are the answers.',
   faqItems: [
     {
       question: 'What is Nexo AI?',

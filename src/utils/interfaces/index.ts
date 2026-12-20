@@ -36,7 +36,7 @@ export interface Translation {
     readonly skills: FeatureContent;
   };
   faqTitle: string;
-  faqDescription: string;
+  faqSubtitle: string;
   faqItems: readonly FaqItem[];
   builtWay: string;
   alreadyWork: string;
