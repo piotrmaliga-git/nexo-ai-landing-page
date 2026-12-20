@@ -1,0 +1,49 @@
+import { useEffect } from 'react';
+
+import { Footer } from './components/layout/Footer';
+import { Header } from './components/layout/Header';
+import { Closing } from './components/sections/Closing';
+import { Features } from './components/sections/Features';
+import { Hero } from './components/sections/Hero';
+import { Toolkit } from './components/sections/Toolkit';
+import { usePreferences } from './hooks/usePreferences';
+import { BackToTop } from './shared/ui/BackToTop';
+import { GlobalStyle, PageShell, SkipLink } from './styles/global';
+import { translations } from './utils/translations';
+
+export default function App() {
+  const { language, theme, changeLanguage, changeTheme } = usePreferences();
+  const content = translations[language];
+
+  useEffect(() => {
+    document.documentElement.lang = language;
+    document.title = content.pageTitle;
+    document.querySelector('meta[name="description"]')?.setAttribute('content', content.heroDescription);
+    document.querySelector('meta[property="og:title"]')?.setAttribute('content', content.pageTitle);
+    document.querySelector('meta[property="og:description"]')?.setAttribute('content', content.heroDescription);
+  }, [language, content]);
+
+  return (
+    <>
+      <GlobalStyle />
+      <PageShell>
+        <SkipLink href="#main-content">{content.skip}</SkipLink>
+        <Header
+          content={content}
+          language={language}
+          theme={theme}
+          onLanguageChange={changeLanguage}
+          onThemeChange={changeTheme}
+        />
+        <main id="main-content" tabIndex={-1}>
+          <Hero content={content} />
+          <Features content={content} />
+          <Toolkit content={content} />
+          <Closing content={content} />
+        </main>
+        <Footer content={content} />
+        <BackToTop label={content.backToTop} />
+      </PageShell>
+    </>
+  );
+}

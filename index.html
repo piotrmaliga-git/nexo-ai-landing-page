@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b0e24" />
+    <script>
+      (() => {
+        let theme;
+        try {
+          theme = localStorage.getItem('nexo-theme');
+        } catch (error) {
+          console.warn('Could not read page preferences:', error);
+        }
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        }
+        document.documentElement.dataset.theme = theme;
+        document.querySelector('meta[name="theme-color"]').content = theme === 'light' ? '#f4f6ff' : '#0b0e24';
+      })();
+    </script>
+    <meta
+      name="description"
+      content="From the first idea to the finished product, Nexo AI brings your workflow together with reusable agents and skills for GitHub Copilot."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Nexo AI — Find your flow" />
+    <meta
+      property="og:description"
+      content="From the first idea to the finished product, Nexo AI brings your workflow together with reusable agents and skills for GitHub Copilot."
+    />
+    <link rel="icon" href="./nexo-ai-logo.svg" type="image/svg+xml" />
+    <title>Nexo AI — Find your flow</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

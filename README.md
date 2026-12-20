@@ -1,0 +1,91 @@
+# Nexo AI landing page
+
+The marketing page for [Nexo AI](https://github.com/piotrmaliga-git/nexo-ai) — reusable agents and skills for GitHub Copilot.
+
+**Live site:** https://piotrmaliga-git.github.io/nexo-ai-landing-page/
+
+## Features
+
+- English and Polish content, picked from the browser language and remembered after you switch.
+- Dark and light themes, picked from the system setting and remembered after you switch.
+- Pre-rendered HTML, so search engines and slow connections see the page before JavaScript loads.
+- Keyboard and screen-reader friendly: skip link, visible focus, and reduced-motion support.
+
+## Tech stack
+
+| Area       | Tool                                                    |
+| ---------- | ------------------------------------------------------- |
+| UI         | React 19, TypeScript                                    |
+| Styling    | styled-components                                       |
+| Build      | Vite                                                    |
+| Lint       | [Oxlint](https://oxc.rs/docs/guide/usage/linter.html)   |
+| Format     | [Oxfmt](https://oxc.rs/docs/guide/usage/formatter.html) |
+| Tests      | Vitest                                                  |
+| Icons/font | Lucide, country-flag-icons, Inter                       |
+
+## Getting started
+
+Requires Node.js 20.19 or newer.
+
+```sh
+npm install
+npm run dev
+```
+
+Open the URL Vite prints (usually http://localhost:5173).
+
+## Scripts
+
+| Command             | What it does                                                 |
+| ------------------- | ------------------------------------------------------------ |
+| `npm run dev`       | Start the development server with hot reload.                |
+| `npm run build`     | Type-check, build, and pre-render the site into `dist/`.     |
+| `npm run preview`   | Serve the built `dist/` folder locally.                      |
+| `npm run typecheck` | Run the TypeScript compiler without emitting files.          |
+| `npm run lint`      | Lint with Oxlint. `npm run lint:fix` applies safe fixes.     |
+| `npm run format`    | Format files with Oxfmt. `npm run format:check` only checks. |
+| `npm test`          | Run unit tests once. `npm run test:watch` re-runs on change. |
+
+## Project structure
+
+```text
+public/                 Static files copied as-is (logo, banner)
+src/
+├── components/
+│   ├── layout/         Header, Footer, LanguageSwitcher
+│   └── sections/       Hero, Features, Toolkit, Closing
+├── shared/ui/          Small reusable UI used across the page (Brand, Arrow, StartButton, BackToTop)
+├── hooks/              usePreferences — language and theme state
+├── styles/             Global styles and shared styled primitives (container, buttons, headings)
+├── utils/
+│   ├── constants/      URLs, storage keys, theme colors, language list
+│   ├── interfaces/     Translation shape and component props
+│   ├── translations/   en.ts, pl.ts
+│   └── types/          Language and Theme
+├── App.tsx             Page layout
+├── main.tsx            Browser entry (hydrates the pre-rendered HTML)
+└── entry-server.tsx    Server entry used by prerender.js
+```
+
+Conventions:
+
+- Each component keeps its styles in a sibling `*.styles.ts` file.
+- Styles shared by several components live in `src/styles`.
+- Components used in more than one place live in `src/shared/ui`; components used once stay with their feature.
+
+## Adding or changing text
+
+All copy lives in `src/utils/translations`. Add a key to the `Translation` interface in `src/utils/interfaces`, then add the text to both `en.ts` and `pl.ts` — TypeScript fails the build if a language is missing a key.
+
+## How rendering works
+
+`npm run build` builds the site, renders the English page to static HTML with `prerender.js`, and React hydrates it in the browser. A small inline script in `index.html` applies the saved theme before first paint to avoid a flash. The saved or detected language is applied right after hydration.
+
+## Editor setup
+
+Install the [Oxc extension](https://oxc.rs/docs/guide/usage/linter/editors.html) for your editor. For VS Code, the repository recommends it in `.vscode/extensions.json` and enables format and fix on save in `.vscode/settings.json`.
+
+## Continuous integration and deployment
+
+- **CI** (`.github/workflows/ci.yml`) runs lint, format check, tests, and build on every pull request and push to `main`.
+- **Deploy** (`.github/workflows/deploy.yml`) builds the site and publishes `dist/` to GitHub Pages on every push to `main`. It can also be started manually from the Actions tab.
