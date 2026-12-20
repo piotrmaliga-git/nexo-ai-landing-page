@@ -15,7 +15,7 @@ export const pl = {
   heroSecond: 'zasługują na',
   heroAccent: 'płynną realizację.',
   heroDescription:
-    'Od pomysłu do gotowego rozwiązania — Nexo AI wspiera tworzenie oprogramowania dzięki agentom i umiejętnościom dla GitHub Copilot.',
+    'Od pomysłu do gotowego rozwiązania - Nexo AI wspiera tworzenie oprogramowania dzięki agentom i umiejętnościom dla GitHub Copilot.',
   exploreGithub: 'Zobacz na GitHubie',
   less: 'Mniej przełączania.',
   more: 'Więcej tworzenia.',
@@ -34,7 +34,7 @@ export const pl = {
     },
     skills: {
       title: 'Utrzymaj rytm.',
-      text: 'Umiejętności wielokrotnego użytku pomagają zachować spójność pracy — od tworzenia gałęzi po przygotowanie pull requestów.',
+      text: 'Umiejętności wielokrotnego użytku pomagają zachować spójność pracy - od tworzenia gałęzi po przygotowanie pull requestów.',
       link: 'Poznaj umiejętności',
     },
   },
@@ -89,5 +89,5 @@ export const pl = {
   visualPlan: 'Plan',
   visualBuild: 'Realizacja',
   visualReview: 'Przegląd',
-  pageTitle: 'Nexo AI — Pracuj w swoim rytmie',
+  pageTitle: 'Nexo AI - Pracuj w swoim rytmie',
 } as const satisfies Translation;
