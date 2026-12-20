@@ -4,7 +4,7 @@
 
 The marketing page for [Nexo AI](https://github.com/piotrmaliga-git/nexo-ai) — reusable agents and skills for GitHub Copilot.
 
-**Live site:** https://piotrmaliga-git.github.io/nexo-ai-landing-page/
+**Live site:** https://nexo-ai-landing-page.vercel.app
 
 ## Features
 
@@ -92,4 +92,4 @@ Install the [Oxc extension](https://oxc.rs/docs/guide/usage/linter/editors.html)
 ## Continuous integration and deployment
 
 - **CI** (`.github/workflows/ci.yml`) runs lint, format check, tests, and build on every pull request and push to `main`.
-- **Deploy** (`.github/workflows/deploy.yml`) builds the site and publishes `dist/` to GitHub Pages on every push to `main`. It can also be started manually from the Actions tab.
+- **Deploy** is handled by [Vercel](https://vercel.com) through its GitHub integration: every push to `main` is deployed to production, and every pull request gets a preview URL. Vercel runs `npm run build` and serves `dist/`.
