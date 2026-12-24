@@ -26,7 +26,7 @@ export const HeaderLayout = styled.header`
   }
 `;
 
-export const Navigation = styled.nav`
+export const Navigation = styled.nav<{ $open: boolean }>`
   display: flex;
   align-items: center;
   gap: 32px;
@@ -47,15 +47,21 @@ export const Navigation = styled.nav`
     color: #505b7f;
   }
   @media (max-width: 900px) {
+    display: ${({ $open }) => ($open ? 'flex' : 'none')};
     order: 3;
     width: 100%;
-    gap: 24px;
-  }
-  @media (max-width: 600px) {
-    gap: 14px;
-    font-size: 13px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+    font-size: 14px;
     a {
-      white-space: nowrap;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    a:last-child {
+      border-bottom: 0;
     }
   }
 `;
@@ -66,6 +72,9 @@ export const HeaderActions = styled.div`
   gap: 10px;
   @media (max-width: 900px) {
     margin-left: auto;
+  }
+  @media (max-width: 600px) {
+    gap: 6px;
   }
 `;
 
@@ -93,4 +102,15 @@ export const ThemeToggle = styled.button`
   display: inline-flex;
   align-items: center;
   justify-content: center;
+`;
+
+export const MenuToggle = styled.button`
+  ${control}
+  width: 42px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  @media (max-width: 900px) {
+    display: inline-flex;
+  }
 `;

@@ -16,7 +16,7 @@ export function Faq({ content: t }: ContentProps) {
       </SectionHeading>
       <FaqList>
         {t.faqItems.map(({ question, answer }) => (
-          <details key={question}>
+          <details key={question} name="faq">
             <summary>
               <span>{question}</span>
               <ChevronDown size={20} aria-hidden="true" />

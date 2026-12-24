@@ -4,11 +4,13 @@ import { BackToTop } from './components/layout/BackToTop';
 import { Footer } from './components/layout/Footer';
 import { Header } from './components/layout/Header';
 import { Closing } from './components/sections/Closing';
+import { Contact } from './components/sections/Contact';
 import { Faq } from './components/sections/Faq';
 import { Features } from './components/sections/Features';
 import { Hero } from './components/sections/Hero';
 import { Toolkit } from './components/sections/Toolkit';
 import { usePreferences } from './hooks/usePreferences';
+import { Reveal } from './shared/ui/Reveal';
 import { translations } from './shared/utils/translations';
 import { GlobalStyle, PageShell, SkipLink } from './styles/global';
 
@@ -37,11 +39,24 @@ export default function App() {
           onThemeChange={changeTheme}
         />
         <main id="main-content" tabIndex={-1}>
-          <Hero content={content} />
-          <Features content={content} />
-          <Toolkit content={content} />
-          <Faq content={content} />
-          <Closing content={content} />
+          <Reveal>
+            <Hero content={content} />
+          </Reveal>
+          <Reveal>
+            <Features content={content} />
+          </Reveal>
+          <Reveal>
+            <Toolkit content={content} />
+          </Reveal>
+          <Reveal>
+            <Closing content={content} />
+          </Reveal>
+          <Reveal>
+            <Contact content={content} />
+          </Reveal>
+          <Reveal>
+            <Faq content={content} />
+          </Reveal>
         </main>
         <Footer content={content} />
         <BackToTop label={content.backToTop} />
