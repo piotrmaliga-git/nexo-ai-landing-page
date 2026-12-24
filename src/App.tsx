@@ -42,8 +42,8 @@ export default function App() {
           <Features content={content} />
           <Toolkit content={content} />
           <Faq content={content} />
-          <Contact content={content} />
           <Closing content={content} />
+          <Contact content={content} />
         </main>
         <Footer content={content} />
         <BackToTop label={content.backToTop} />
