@@ -1,6 +1,17 @@
-import { styled } from 'styled-components';
+import { keyframes, styled } from 'styled-components';
 
 import { container } from '../../styles/shared';
+
+const revealAnswer = keyframes`
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+`;
 
 export const FaqSection = styled.section`
   ${container}
@@ -59,6 +70,9 @@ export const FaqList = styled.div`
     font-size: 15px;
     line-height: 1.7;
   }
+  details[open] p {
+    animation: ${revealAnswer} 220ms ease-out both;
+  }
   [data-theme='light'] & details {
     background: linear-gradient(140deg, #fff, #edf0fc);
   }
@@ -72,6 +86,11 @@ export const FaqList = styled.div`
     }
     details p {
       padding: 0 20px 20px;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    details[open] p {
+      animation: none;
     }
   }
 `;
