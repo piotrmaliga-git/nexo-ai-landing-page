@@ -8,6 +8,8 @@ export const pl = {
   faq: 'FAQ',
   toolkit: 'Zestaw narzędzi',
   language: 'Język',
+  openNavigation: 'Otwórz menu nawigacyjne',
+  closeNavigation: 'Zamknij menu nawigacyjne',
   light: 'Włącz jasny motyw',
   dark: 'Włącz ciemny motyw',
   start: 'Zacznij teraz',

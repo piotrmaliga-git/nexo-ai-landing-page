@@ -8,6 +8,8 @@ export const en = {
   faq: 'FAQ',
   toolkit: 'The toolkit',
   language: 'Language',
+  openNavigation: 'Open navigation menu',
+  closeNavigation: 'Close navigation menu',
   light: 'Switch to light mode',
   dark: 'Switch to dark mode',
   start: 'Get started',

@@ -19,6 +19,8 @@ export interface Translation {
   faq: string;
   toolkit: string;
   language: string;
+  openNavigation: string;
+  closeNavigation: string;
   light: string;
   dark: string;
   start: string;
