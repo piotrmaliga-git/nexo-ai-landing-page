@@ -41,9 +41,9 @@ export default function App() {
           <Hero content={content} />
           <Features content={content} />
           <Toolkit content={content} />
-          <Faq content={content} />
           <Closing content={content} />
           <Contact content={content} />
+          <Faq content={content} />
         </main>
         <Footer content={content} />
         <BackToTop label={content.backToTop} />

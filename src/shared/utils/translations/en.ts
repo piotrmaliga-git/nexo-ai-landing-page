@@ -7,7 +7,7 @@ export const en = {
   how: 'How it works',
   faq: 'FAQ',
   toolkit: 'The toolkit',
-  contact: 'Contact',
+  contact: 'Contact us',
   contactTitle: 'Contact us',
   contactDescription:
     "Have an idea, feedback or a question? We'd love to hear from you. Use the form below to get in touch with Nexo AI.",
