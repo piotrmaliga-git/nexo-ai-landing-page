@@ -47,19 +47,9 @@ export const Navigation = styled.nav<{ $open: boolean }>`
     color: #505b7f;
   }
   @media (max-width: 900px) {
+    display: ${({ $open }) => ($open ? 'flex' : 'none')};
     order: 3;
     width: 100%;
-    gap: 24px;
-  }
-  @media (max-width: 600px) {
-    gap: 14px;
-    font-size: 13px;
-    a {
-      white-space: nowrap;
-    }
-  }
-  @media (max-width: 700px) {
-    display: ${({ $open }) => ($open ? 'flex' : 'none')};
     flex-direction: column;
     align-items: stretch;
     gap: 0;
@@ -120,7 +110,7 @@ export const MenuToggle = styled.button`
   display: none;
   align-items: center;
   justify-content: center;
-  @media (max-width: 700px) {
+  @media (max-width: 900px) {
     display: inline-flex;
   }
 `;
