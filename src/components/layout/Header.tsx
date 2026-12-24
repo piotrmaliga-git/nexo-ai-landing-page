@@ -18,6 +18,7 @@ export function Header({ content: t, language, theme, onLanguageChange, onThemeC
         <a href="#how-it-works">{t.how}</a>
         <a href="#toolkit">{t.toolkit}</a>
         <a href="#faq">{t.faq}</a>
+        <a href="#contact">{t.contact}</a>
         <a href={REPOSITORY_URL}>
           GitHub <Arrow />
         </a>

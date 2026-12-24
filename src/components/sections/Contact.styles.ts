@@ -1,0 +1,108 @@
+import { styled } from 'styled-components';
+
+import { container } from '../../styles/shared';
+
+export const ContactSection = styled.section`
+  ${container}
+  padding-bottom: 115px;
+  @media (max-width: 600px) {
+    padding-bottom: 85px;
+  }
+`;
+
+export const ContactIntro = styled.div`
+  max-width: 760px;
+  margin-inline: auto;
+  text-align: center;
+`;
+
+export const ContactDescription = styled.p`
+  max-width: 680px;
+  margin: 18px auto 0;
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.7;
+`;
+
+export const ContactForm = styled.form`
+  max-width: 720px;
+  display: grid;
+  gap: 22px;
+  margin: 48px auto 0;
+`;
+
+export const ContactField = styled.label`
+  display: grid;
+  gap: 9px;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+`;
+
+const field = `
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--text);
+  font: inherit;
+  font-size: 15px;
+  transition: border-color 0.2s ease;
+  &::placeholder {
+    color: var(--dim);
+  }
+  &:focus-visible {
+    outline: 2px solid var(--cyan);
+    outline-offset: 2px;
+  }
+  [data-theme='light'] & {
+    background: rgba(255, 255, 255, 0.8);
+  }
+`;
+
+export const ContactInput = styled.input`
+  ${field}
+  min-height: 50px;
+  padding: 0 14px;
+`;
+
+export const ContactTextarea = styled.textarea`
+  ${field}
+  min-height: 145px;
+  padding: 14px;
+  resize: vertical;
+`;
+
+export const ContactActions = styled.div`
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  @media (max-width: 600px) {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+`;
+
+export const SendButton = styled.button`
+  min-height: 48px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 7px;
+  background: linear-gradient(110deg, #9b8cff, #72baf0);
+  color: #10152f;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: not-allowed;
+  &:disabled {
+    opacity: 0.65;
+  }
+`;
+
+export const ContactNote = styled.p`
+  margin: 0;
+  color: var(--dim);
+  font-size: 13px;
+  line-height: 1.5;
+`;

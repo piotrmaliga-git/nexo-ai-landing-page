@@ -18,6 +18,17 @@ export interface Translation {
   how: string;
   faq: string;
   toolkit: string;
+  contact: string;
+  contactTitle: string;
+  contactDescription: string;
+  contactEmail: string;
+  contactSubject: string;
+  contactMessage: string;
+  contactEmailPlaceholder: string;
+  contactSubjectPlaceholder: string;
+  contactMessagePlaceholder: string;
+  contactSend: string;
+  contactUnavailable: string;
   language: string;
   openNavigation: string;
   closeNavigation: string;

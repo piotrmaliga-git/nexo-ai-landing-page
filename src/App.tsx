@@ -4,6 +4,7 @@ import { BackToTop } from './components/layout/BackToTop';
 import { Footer } from './components/layout/Footer';
 import { Header } from './components/layout/Header';
 import { Closing } from './components/sections/Closing';
+import { Contact } from './components/sections/Contact';
 import { Faq } from './components/sections/Faq';
 import { Features } from './components/sections/Features';
 import { Hero } from './components/sections/Hero';
@@ -41,6 +42,7 @@ export default function App() {
           <Features content={content} />
           <Toolkit content={content} />
           <Faq content={content} />
+          <Contact content={content} />
           <Closing content={content} />
         </main>
         <Footer content={content} />
