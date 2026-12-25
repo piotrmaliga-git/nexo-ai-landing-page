@@ -1,5 +1,5 @@
+import type { ContentProps } from '../../shared/types';
 import { StartButton } from '../../shared/ui/StartButton';
-import type { ContentProps } from '../../shared/utils/interfaces';
 import { GradientText, SectionTitle } from '../../styles/shared';
 import { ClosingPanel, ClosingSection } from './Closing.styles';
 

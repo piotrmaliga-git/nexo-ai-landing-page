@@ -1,10 +1,10 @@
+import { MarkGithubIcon } from '@primer/octicons-react';
 import { Menu, Moon, Sun, X } from 'lucide-react';
 import { useState } from 'react';
 
-import { Arrow } from '../../shared/ui/Arrow';
+import { REPOSITORY_URL } from '../../shared/constants';
+import type { HeaderProps } from '../../shared/types';
 import { Brand } from '../../shared/ui/Brand';
-import { REPOSITORY_URL } from '../../shared/utils/constants';
-import type { HeaderProps } from '../../shared/utils/interfaces';
 import { HeaderActions, HeaderLayout, MenuToggle, Navigation, ThemeToggle } from './Header.styles';
 import { LanguageSwitcher } from './LanguageSwitcher';
 
@@ -12,7 +12,7 @@ export function Header({ content: t, language, theme, onLanguageChange, onThemeC
   const [menuOpen, setMenuOpen] = useState(false);
   const themeLabel = theme === 'dark' ? t.light : t.dark;
   return (
-    <HeaderLayout>
+    <HeaderLayout $menuOpen={menuOpen}>
       <Brand />
       <Navigation id="site-navigation" aria-label={t.navigation} $open={menuOpen} onClick={() => setMenuOpen(false)}>
         <a href="#how-it-works">{t.how}</a>
@@ -20,7 +20,7 @@ export function Header({ content: t, language, theme, onLanguageChange, onThemeC
         <a href="#faq">{t.faq}</a>
         <a href="#contact">{t.contact}</a>
         <a href={REPOSITORY_URL}>
-          GitHub <Arrow />
+          <MarkGithubIcon size={16} aria-hidden="true" /> GitHub
         </a>
       </Navigation>
       <HeaderActions>

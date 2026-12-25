@@ -1,9 +1,8 @@
 import { Check, ChevronDown } from 'lucide-react';
 import { useEffect, useRef } from 'react';
 
-import { LANGUAGES } from '../../shared/utils/constants';
-import type { LanguageSwitcherProps } from '../../shared/utils/interfaces';
-import type { Language } from '../../shared/utils/types';
+import { LANGUAGES } from '../../shared/constants';
+import type { Language, LanguageSwitcherProps } from '../../shared/types';
 import { LanguageOption, LanguageOptions, LanguagePicker, LanguageSummary } from './LanguageSwitcher.styles';
 
 export function LanguageSwitcher({ label, language, onChange }: LanguageSwitcherProps) {

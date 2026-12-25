@@ -75,11 +75,11 @@ export const HeroCopy = styled.div`
   }
 `;
 
-export const HeroVisual = styled.div`
+export const HeroVisual = styled.figure`
   position: relative;
   width: 475px;
   max-width: 100%;
-  margin-inline: auto;
+  margin: 0 auto;
   height: 510px;
   display: grid;
   place-items: center;

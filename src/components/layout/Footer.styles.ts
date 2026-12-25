@@ -25,14 +25,14 @@ export const FooterLayout = styled.footer`
     margin: 0;
   }
   & > a:last-child {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
     margin-left: auto;
     color: #9da7ce;
     font-size: 13px;
     font-weight: 700;
     letter-spacing: 0.03em;
-  }
-  & > a:last-child span {
-    color: var(--cyan);
   }
   [data-theme='light'] & p,
   [data-theme='light'] & > a:last-child {

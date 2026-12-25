@@ -1,6 +1,6 @@
+import { REPOSITORY_URL } from '../../shared/constants';
+import type { ContentProps } from '../../shared/types';
 import { Arrow } from '../../shared/ui/Arrow';
-import { REPOSITORY_URL } from '../../shared/utils/constants';
-import type { ContentProps } from '../../shared/utils/interfaces';
 import { GradientText, SectionTitle, TextLink } from '../../styles/shared';
 import { ToolkitDescription, ToolkitList, ToolkitSection } from './Toolkit.styles';
 

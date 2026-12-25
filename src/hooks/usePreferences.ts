@@ -1,8 +1,7 @@
 import { useEffect, useState } from 'react';
 
-import { DEFAULT_LANGUAGE, DEFAULT_THEME, STORAGE_KEYS, THEME_COLORS } from '../shared/utils/constants';
-import type { Preferences } from '../shared/utils/interfaces';
-import type { Language, Theme } from '../shared/utils/types';
+import { DEFAULT_LANGUAGE, DEFAULT_THEME, STORAGE_KEYS, THEME_COLORS } from '../shared/constants';
+import type { Language, Preferences, Theme } from '../shared/types';
 
 export function isLanguage(value: string | null | undefined): value is Language {
   return value === 'en' || value === 'pl';
@@ -46,13 +45,11 @@ export function usePreferences(): Preferences {
   const [language, setLanguage] = useState<Language>(DEFAULT_LANGUAGE);
   const [theme, setTheme] = useState<Theme>(DEFAULT_THEME);
 
-  /* oxlint-disable react/set-state-in-effect */
   useEffect(() => {
     setLanguage(readPreference(STORAGE_KEYS.language, detectLanguage(navigator.language), isLanguage));
     const initialTheme = document.documentElement.dataset.theme;
     setTheme(isTheme(initialTheme) ? initialTheme : DEFAULT_THEME);
   }, []);
-  /* oxlint-enable react/set-state-in-effect */
 
   function changeLanguage(value: Language) {
     setLanguage(value);

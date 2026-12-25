@@ -1,6 +1,6 @@
 import { styled } from 'styled-components';
 
-import { container } from '../../styles/shared';
+import { container } from '../../../styles/shared';
 
 export const ContactSection = styled.section`
   ${container}
@@ -39,6 +39,13 @@ export const ContactField = styled.label`
   font-weight: 600;
 `;
 
+export const ContactFieldError = styled.span`
+  color: #e64b4b;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.5;
+`;
+
 const field = `
   width: 100%;
   border: 1px solid var(--border);
@@ -54,6 +61,9 @@ const field = `
   &:focus-visible {
     outline: 2px solid var(--cyan);
     outline-offset: 2px;
+  }
+  &[aria-invalid='true'] {
+    border-color: #e64b4b;
   }
   [data-theme='light'] & {
     background: rgba(255, 255, 255, 0.8);
@@ -94,15 +104,60 @@ export const SendButton = styled.button`
   font: inherit;
   font-size: 14px;
   font-weight: 700;
-  cursor: not-allowed;
+  cursor: pointer;
   &:disabled {
+    cursor: not-allowed;
     opacity: 0.65;
+  }
+  &:focus-visible {
+    outline: 2px solid var(--cyan);
+    outline-offset: 2px;
   }
 `;
 
-export const ContactNote = styled.p`
+export const ContactNotification = styled.div<{ $kind: 'success' | 'error' }>`
+  position: fixed;
+  top: max(24px, env(safe-area-inset-top));
+  right: max(24px, env(safe-area-inset-right));
+  z-index: 40;
+  width: min(400px, calc(100% - 48px));
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
   margin: 0;
-  color: var(--dim);
-  font-size: 13px;
+  padding: 14px 18px;
+  background: var(--background);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  border: 1px solid var(--border);
+  border-left: 4px solid ${({ $kind }) => ($kind === 'error' ? '#e64b4b' : 'var(--cyan)')};
+  border-radius: 8px;
+  color: var(--text);
+  font-size: 14px;
   line-height: 1.5;
+  overflow-wrap: anywhere;
+  @media (max-width: 600px) {
+    top: max(16px, env(safe-area-inset-top));
+    right: max(16px, env(safe-area-inset-right));
+    width: calc(100% - 32px);
+  }
+`;
+
+export const DismissNotificationButton = styled.button`
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  &:hover {
+    color: var(--text);
+  }
+  &:focus-visible {
+    outline: 2px solid var(--cyan);
+    outline-offset: 2px;
+  }
 `;
