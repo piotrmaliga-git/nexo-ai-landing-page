@@ -18,14 +18,14 @@ specifications, planning, implementation, testing, and review through reusable a
 
 ## Tech stack
 
-| Area       | Tool |
-| ---------- | ---- |
-| UI         | [React 19](https://react.dev/), [TypeScript](https://www.typescriptlang.org/) |
-| Styling    | [styled-components](https://styled-components.com/) |
-| Build      | [Vite](https://vite.dev/) |
-| Lint       | [Oxlint](https://oxc.rs/docs/guide/usage/linter.html) |
-| Format     | [Oxfmt](https://oxc.rs/docs/guide/usage/formatter.html) |
-| Tests      | [Vitest](https://vitest.dev/), [Playwright](https://playwright.dev/) |
+| Area       | Tool                                                                                                                                                                                                    |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| UI         | [React 19](https://react.dev/), [TypeScript](https://www.typescriptlang.org/)                                                                                                                           |
+| Styling    | [styled-components](https://styled-components.com/)                                                                                                                                                     |
+| Build      | [Vite](https://vite.dev/)                                                                                                                                                                               |
+| Lint       | [Oxlint](https://oxc.rs/docs/guide/usage/linter.html)                                                                                                                                                   |
+| Format     | [Oxfmt](https://oxc.rs/docs/guide/usage/formatter.html)                                                                                                                                                 |
+| Tests      | [Vitest](https://vitest.dev/), [Playwright](https://playwright.dev/)                                                                                                                                    |
 | Icons/font | [Lucide](https://lucide.dev/), [Primer Octicons React](https://github.com/primer/octicons), [country-flag-icons](https://github.com/catamphetamine/country-flag-icons), [Inter](https://rsms.me/inter/) |
 
 ## Getting started
