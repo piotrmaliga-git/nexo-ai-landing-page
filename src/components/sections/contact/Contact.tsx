@@ -19,7 +19,7 @@ import {
   ContactTextarea,
   SendButton,
 } from './Contact.styles';
-import { ContactEmailError, sendContactEmail } from './contactEmail';
+import { sendContactEmail } from './contactEmail';
 
 export function Contact({ content: t }: ContentProps) {
   const sending = useRef(false);
@@ -80,8 +80,7 @@ export function Contact({ content: t }: ContentProps) {
       form.reset();
       notify('success', t.contactSuccess);
     } catch (error) {
-      const unconfigured = error instanceof ContactEmailError && error.reason === 'unconfigured';
-      notify('error', unconfigured ? t.contactUnavailable : t.contactError);
+      notify('error', t.contactError);
       console.error('Contact message sending failed', error);
     } finally {
       sending.current = false;

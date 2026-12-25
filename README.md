@@ -58,6 +58,12 @@ npm run dev
 
 Open the URL Vite prints (usually http://localhost:5173).
 
+To enable the contact form, set `EMAILJS_TEMPLATE_ID` and `EMAILJS_PUBLIC_KEY` in
+`.env.local` or in the deployment environment, then restart or rebuild the site.
+The existing `VITE_EMAILJS_TEMPLATE_ID` and `VITE_EMAILJS_PUBLIC_KEY` names also work;
+the unprefixed names take precedence if both are set. These values are included in the
+browser bundle, so use only an EmailJS public key, never a private key.
+
 ## Testing
 
 Run these commands from the project directory after installing dependencies.
