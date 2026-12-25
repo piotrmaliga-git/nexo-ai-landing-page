@@ -1,4 +1,6 @@
-import type { Language, Theme } from '../types';
+export type Language = 'en' | 'pl';
+
+export type Theme = 'dark' | 'light';
 
 export interface FeatureContent {
   title: string;
@@ -9,6 +11,11 @@ export interface FeatureContent {
 export interface FaqItem {
   question: string;
   answer: string;
+}
+
+export interface ToolchainContent {
+  name: string;
+  text: string;
 }
 
 export interface Translation {
@@ -29,6 +36,13 @@ export interface Translation {
   contactMessagePlaceholder: string;
   contactSend: string;
   contactUnavailable: string;
+  contactInvalidFields: string;
+  contactFieldRequired: string;
+  contactInvalidEmail: string;
+  contactSending: string;
+  contactSuccess: string;
+  contactError: string;
+  contactDismissNotification: string;
   language: string;
   openNavigation: string;
   closeNavigation: string;
@@ -54,6 +68,16 @@ export interface Translation {
   builtWay: string;
   alreadyWork: string;
   toolkitDescription: string;
+  toolchainTitle: string;
+  toolchainSubtitle: string;
+  toolchainDescription: string;
+  toolchainItems: {
+    readonly copilot: ToolchainContent;
+    readonly openspec: ToolchainContent;
+    readonly github: ToolchainContent;
+    readonly playwright: ToolchainContent;
+    readonly devtools: ToolchainContent;
+  };
   exploreRepo: string;
   items: readonly [readonly [string, string], readonly [string, string], readonly [string, string]];
   ready: string;
@@ -68,6 +92,7 @@ export interface Translation {
   visualPlan: string;
   visualBuild: string;
   visualReview: string;
+  workflowDescription: string;
   pageTitle: string;
 }
 

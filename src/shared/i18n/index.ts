@@ -1,5 +1,4 @@
-import type { Translation } from '../interfaces';
-import type { Language } from '../types';
+import type { Language, Translation } from '../types';
 import { en } from './en';
 import { pl } from './pl';
 

@@ -1,8 +1,9 @@
-import { Asterisk, Check, Code2, GitBranch } from 'lucide-react';
+import { MarkGithubIcon } from '@primer/octicons-react';
+import { Asterisk, Check, Code2 } from 'lucide-react';
 
+import { LOGO_URL, REPOSITORY_URL } from '../../shared/constants';
+import type { ContentProps } from '../../shared/types';
 import { StartButton } from '../../shared/ui/StartButton';
-import { LOGO_URL, REPOSITORY_URL } from '../../shared/utils/constants';
-import type { ContentProps } from '../../shared/utils/interfaces';
 import { GradientText } from '../../styles/shared';
 import { HeroCopy, HeroSection, HeroVisual, SecondaryButton } from './Hero.styles';
 
@@ -19,12 +20,12 @@ export function Hero({ content: t }: ContentProps) {
         <div className="hero-actions">
           <StartButton label={t.start} />
           <SecondaryButton href={REPOSITORY_URL}>
-            <GitBranch size={17} aria-hidden="true" />
+            <MarkGithubIcon size={17} aria-hidden="true" />
             {t.exploreGithub}
           </SecondaryButton>
         </div>
       </HeroCopy>
-      <HeroVisual aria-hidden="true">
+      <HeroVisual aria-label={t.workflowDescription}>
         <div className="orbit orbit-one" />
         <div className="orbit orbit-two" />
         <div className="visual-grid" />
@@ -36,7 +37,7 @@ export function Hero({ content: t }: ContentProps) {
         <div className="connection connection-bottom" />
         <div className="flow-node node-plan">
           <span className="node-icon">
-            <Asterisk size={20} />
+            <Asterisk size={20} aria-hidden="true" />
           </span>
           <span>
             <small>{t.think}</small>
@@ -45,7 +46,7 @@ export function Hero({ content: t }: ContentProps) {
         </div>
         <div className="flow-node node-code">
           <span className="node-icon code-icon">
-            <Code2 size={18} />
+            <Code2 size={18} aria-hidden="true" />
           </span>
           <span>
             <small>{t.create}</small>
@@ -54,7 +55,7 @@ export function Hero({ content: t }: ContentProps) {
         </div>
         <div className="flow-node node-review">
           <span className="node-icon">
-            <Check size={20} />
+            <Check size={20} aria-hidden="true" />
           </span>
           <span>
             <small>{t.refine}</small>

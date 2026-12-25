@@ -1,6 +1,6 @@
 import { ChevronDown } from 'lucide-react';
 
-import type { ContentProps } from '../../shared/utils/interfaces';
+import type { ContentProps } from '../../shared/types';
 import { SectionHeading, SectionTitle } from '../../styles/shared';
 import { FaqList, FaqSection } from './Faq.styles';
 

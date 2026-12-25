@@ -2,7 +2,7 @@ import { css, styled } from 'styled-components';
 
 import { container } from '../../styles/shared';
 
-export const HeaderLayout = styled.header`
+export const HeaderLayout = styled.header<{ $menuOpen: boolean }>`
   ${container}
   position: relative;
   z-index: 20;
@@ -19,6 +19,7 @@ export const HeaderLayout = styled.header`
     height: auto;
     flex-wrap: wrap;
     padding-block: 18px;
+    padding-bottom: ${({ $menuOpen }) => ($menuOpen ? '0' : '18px')};
     row-gap: 18px;
   }
   @media (max-width: 600px) {
@@ -34,14 +35,13 @@ export const Navigation = styled.nav<{ $open: boolean }>`
   font-size: 14px;
   font-weight: 500;
   a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
     transition: color 0.2s ease;
   }
   a:hover {
     color: var(--cyan);
-  }
-  a span {
-    color: var(--dim);
-    margin-left: 3px;
   }
   [data-theme='light'] & {
     color: #505b7f;
@@ -53,11 +53,13 @@ export const Navigation = styled.nav<{ $open: boolean }>`
     flex-direction: column;
     align-items: stretch;
     gap: 0;
-    padding-top: 8px;
     border-top: 1px solid var(--border);
     font-size: 14px;
     a {
+      box-sizing: border-box;
+      min-height: 48px;
       padding: 12px 0;
+      line-height: 20px;
       border-bottom: 1px solid var(--border);
     }
     a:last-child {
