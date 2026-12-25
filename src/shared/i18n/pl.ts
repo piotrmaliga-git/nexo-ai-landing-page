@@ -18,7 +18,6 @@ export const pl = {
   contactSubjectPlaceholder: 'Napisz, w czym możemy pomóc',
   contactMessagePlaceholder: 'Wpisz wiadomość',
   contactSend: 'Wyślij wiadomość',
-  contactUnavailable: 'Wysyłanie jest niedostępne: skonfiguruj identyfikator szablonu i klucz publiczny EmailJS.',
   contactInvalidFields: 'Podaj poprawny adres e-mail i uzupełnij temat oraz wiadomość.',
   contactFieldRequired: 'To pole jest wymagane.',
   contactInvalidEmail: 'Podaj poprawny adres e-mail.',

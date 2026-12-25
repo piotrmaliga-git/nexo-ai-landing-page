@@ -18,7 +18,6 @@ export const en = {
   contactSubjectPlaceholder: 'Let us know how we can help',
   contactMessagePlaceholder: 'Leave a message',
   contactSend: 'Send message',
-  contactUnavailable: 'Sending is unavailable: the EmailJS template ID and public key must be configured.',
   contactInvalidFields: 'Please enter a valid email address and fill in the subject and message.',
   contactFieldRequired: 'This field is required.',
   contactInvalidEmail: 'Please enter a valid email address.',

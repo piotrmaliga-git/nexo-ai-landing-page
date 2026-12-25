@@ -35,7 +35,6 @@ export interface Translation {
   contactSubjectPlaceholder: string;
   contactMessagePlaceholder: string;
   contactSend: string;
-  contactUnavailable: string;
   contactInvalidFields: string;
   contactFieldRequired: string;
   contactInvalidEmail: string;
