@@ -74,7 +74,7 @@ export const pl = {
     {
       question: 'Co zawiera ?',
       answer:
-        'Wtyczka zawiera Orchestratora, Executora, osiem umiejętności i konfigurację MCP dla GitHuba w trybie tylko do odczytu, Playwright i Chrome DevTools. Instalator dodaje też wtyczkę TokenEconomizer. Ewaluatory scenariuszy pozostają w repozytorium i nie są instalowane z wtyczką. Dostępność narzędzi i uwierzytelnianie zależą od klienta Copilota.',
+        'Wtyczka zawiera Orchestratora, Executora, osiem umiejętności i konfigurację MCP dla GitHuba w trybie tylko do odczytu, Vercel, Netlify, Nx, Postman i Playwright. Instalator dodaje też wtyczkę TokenEconomizer. Ewaluatory scenariuszy pozostają w repozytorium i nie są instalowane z wtyczką. Połączenia, uwierzytelnianie i dostępność narzędzi zależą od klienta, konta i obszaru roboczego.',
     },
     {
       question: 'Czy agenci potrzebują czegoś z mojego projektu ?',
@@ -122,9 +122,9 @@ export const pl = {
       name: 'Playwright',
       text: 'Pozwala przeglądać działające interfejsy i dokumentować wyniki testów oraz zrzuty ekranu.',
     },
-    devtools: {
-      name: 'Chrome DevTools',
-      text: 'Pozwala analizować komunikaty konsoli, żądania sieciowe i wydajność przeglądarki.',
+    integrations: {
+      name: 'Chmura i środowisko pracy',
+      text: 'Vercel, Netlify, Nx i Postman zapewniają kontekst platform i obszaru roboczego, gdy są połączone i dostępne.',
     },
   },
   exploreRepo: 'Poznaj repozytorium',

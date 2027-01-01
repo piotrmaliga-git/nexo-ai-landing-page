@@ -1,5 +1,5 @@
 import { MarkGithubIcon } from '@primer/octicons-react';
-import { Bot, FileText, Gauge, Monitor } from 'lucide-react';
+import { Bot, Cloud, FileText, Monitor } from 'lucide-react';
 import type { ReactNode } from 'react';
 
 import type { ContentProps, Translation } from '../../shared/types';
@@ -11,7 +11,7 @@ const tools = [
   { key: 'openspec', icon: <FileText size={22} aria-hidden="true" /> },
   { key: 'github', icon: <MarkGithubIcon size={22} aria-hidden="true" /> },
   { key: 'playwright', icon: <Monitor size={22} aria-hidden="true" /> },
-  { key: 'devtools', icon: <Gauge size={22} aria-hidden="true" /> },
+  { key: 'integrations', icon: <Cloud size={22} aria-hidden="true" /> },
 ] as const satisfies readonly { key: keyof Translation['toolchainItems']; icon: ReactNode }[];
 
 export function Toolchain({ content: t }: ContentProps) {
