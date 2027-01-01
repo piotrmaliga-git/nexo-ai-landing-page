@@ -75,7 +75,7 @@ export interface Translation {
     readonly openspec: ToolchainContent;
     readonly github: ToolchainContent;
     readonly playwright: ToolchainContent;
-    readonly devtools: ToolchainContent;
+    readonly integrations: ToolchainContent;
   };
   exploreRepo: string;
   items: readonly [readonly [string, string], readonly [string, string], readonly [string, string]];

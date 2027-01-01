@@ -74,7 +74,7 @@ export const en = {
     {
       question: 'What is included ?',
       answer:
-        'The plugin includes the Orchestrator and Executor, eight skills, and MCP configuration for read-only GitHub, Playwright, and Chrome DevTools. The installer also sets up TokenEconomizer as a companion plugin. Scenario-based evaluators stay in the repository; they are not installed with the plugin. Tool availability and authentication depend on your Copilot client.',
+        'The plugin includes the Orchestrator and Executor, eight skills, and MCP configuration for read-only GitHub, Vercel, Netlify, Nx, Postman, and Playwright. The installer also sets up TokenEconomizer as a companion plugin. Scenario-based evaluators stay in the repository; they are not installed with the plugin. Connections, authentication, and available tools depend on your client, account, and workspace.',
     },
     {
       question: 'Do the agents need anything from my project ?',
@@ -122,9 +122,9 @@ export const en = {
       name: 'Playwright',
       text: 'Explores running interfaces and helps produce browser-test and screenshot evidence.',
     },
-    devtools: {
-      name: 'Chrome DevTools',
-      text: 'Inspects browser console messages, network requests, and performance.',
+    integrations: {
+      name: 'Cloud & workspace',
+      text: 'Vercel, Netlify, Nx, and Postman provide platform and workspace context when connected and available.',
     },
   },
   exploreRepo: 'Explore the repository',
